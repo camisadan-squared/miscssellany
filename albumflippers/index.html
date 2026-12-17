@@ -16,10 +16,15 @@
         perspective: 800px;
     }
 
+    .albcontainer:first-child {
+        padding-left: 2rem;
+        /*gives it a good grip*/
+    }
+
     .album {
         max-height: 10rem;
         flex-shrink: 0;
-        padding: 1rem;
+        padding: .5rem;
         transform: perspective(600px) rotateX(10deg) rotateY(82deg);
         margin-inline: -4.5rem;
 
@@ -27,12 +32,15 @@
             transform 0.5s ease,
             margin 0.5s ease;
 
+        backface-visibility: hidden;
+        transform-style: preserve-3d;
+        -webkit-transform-style: preserve-3d;
         will-change: transform;
     }
 
     .album:hover {
-        transform: perspective(600px) rotateX(0deg) rotateY(48deg);
-        margin-inline: 1rem;
+        transform: perspective(600px) rotateX(0deg) rotateY(20deg) scale(1.6);
+        margin-inline: 4rem;
         z-index: 10;
     }
 </style>
@@ -50,6 +58,11 @@
         <img class="album " src="/albumflippers/static/patd2.jpg">
         <img class="album " src="/albumflippers/static/morrissey1.png">
         <img class="album " src="/albumflippers/static/morrissey2.png">
+        <img class="album " src="/albumflippers/static/michael1.png">
+        <img class="album " src="/albumflippers/static/tbp.png">
+        <img class="album " src="/albumflippers/static/infinity.png">
+        <img class="album " src="/albumflippers/static/bullets.png">
+        <img class="album " src="/albumflippers/static/cork.png">
 
     </div>
 
